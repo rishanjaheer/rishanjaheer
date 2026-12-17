@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi! I'm Rishan 👋
 
-<!--
-**rishanjaheer/rishanjaheer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring AI + Software Engineer | Working to make driving safer with technology<br>
+📍 Atlanta, GA
 
-Here are some ideas to get you started:
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+  <img src="banner-light.svg" alt="Signals travelling through a small network" width="100%">
+</picture>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎓 Education
+
+**Georgia Institute of Technology**<br>
+*B.S. in Computer Science*, Concentration: Intelligence & Information Internetworks
+
+**Relevant Coursework:** Data Structures & Algorithms, Object-Oriented Programming, Discrete Math, Linear Algebra, Calculus III
+
+## 🚀 What I've Built
+
+- **DriveQwest**: teen driving safety app · 1.1K users · 5.0 App Store rating · $25K raised
+- **Nomi**: app that scans over-the-counter medicines for a personalized safety score, built with GT Big Data Big Impact
+- **SchemaPilot**: ask your data questions in plain English, fully on your own machine
+- **Cascade**: a probe that spots when a small language model is likely wrong
+
+## ⚡ Contact
+
+📬 Reach out! [Email](mailto:rjaheer3@gatech.edu) · [LinkedIn](https://www.linkedin.com/in/rishan-jaheer/)
