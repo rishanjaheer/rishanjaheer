@@ -1,6 +1,6 @@
 # Hi! I'm Rishan 👋
 
-Aspiring AI + Software Engineer | Working to make driving safer with technology<br>
+Aspiring AI + Software Engineer | Interested in SWE, machine learning, and product. <br>
 📍 Atlanta, GA
 
 <picture>
@@ -13,7 +13,7 @@ Aspiring AI + Software Engineer | Working to make driving safer with technology<
 **Georgia Institute of Technology**<br>
 *B.S. in Computer Science*, Concentration: Intelligence & Information Internetworks
 
-**Relevant Coursework:** Data Structures & Algorithms, Object-Oriented Programming, Discrete Math, Linear Algebra, Calculus III
+**Relevant Coursework:** Data Structures & Algorithms, Discrete Math, Computer Organization & Programming, Object-Oriented Programming, Linear Algebra
 
 ## 🚀 What I've Built
 
